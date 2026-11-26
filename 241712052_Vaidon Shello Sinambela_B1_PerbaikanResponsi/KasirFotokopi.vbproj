@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>KasirFotokopi</AssemblyName>
+    <RootNamespace>KasirFotokopi</RootNamespace>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <MyType>Empty</MyType>
+    <StartupObject>KasirFotokopi.Program</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Update="FrmKasir.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmKasir.Designer.vb">
+      <DependentUpon>FrmKasir.vb</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+</Project>
