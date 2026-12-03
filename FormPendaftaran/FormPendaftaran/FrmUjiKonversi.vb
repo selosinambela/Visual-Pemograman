@@ -14,6 +14,7 @@
 
     Private Sub btnVal_Click(sender As Object, e As EventArgs) Handles btnVal.Click
         Dim angka As Double = Val(txtInput.Text)
+        lblHasil.Text = "Val menghasilkan: " & angka.ToString()
     End Sub
 
     Private Sub btnTryParse_Click(sender As Object, e As EventArgs) Handles btnTryParse.Click

@@ -1,3 +1,23 @@
 .vs/
 bin/
 obj/
+
+# Pengaturan mesin lokal dan hasil arsip, bukan sumber proyek.
+*.user
+*.suo
+*.zip
+.env
+.env.*
+!.env.example
+appsettings.json
+appsettings.local.json
+supabase.local.json
+*.publishsettings
+
+# Salinan lokal yang bukan proyek kanonis dalam repositori ini.
+/Pertemuan 6 - Database - Copy/
+/Pertemuan 2-Komponen Visual/Pertemuan 2-Komponen Visual/
+/Pertemuan 2-Komponen Visual/Pertemuan 2-Komponen Visual.slnx
+/Pertemuan 2-Komponen Visual/.gitignore
+/RANTAU-Gear/
+/*_B1_ResponsiPerbaikan/

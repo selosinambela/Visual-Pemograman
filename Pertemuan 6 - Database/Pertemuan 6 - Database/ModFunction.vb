@@ -15,7 +15,7 @@ Module ModFunction
                 End Using
             End Using
         Catch ex As Exception
-            MessageBox.Show("Gagal mengambil data" & vbCrLf & ex.Message, " database")
+            MessageBox.Show("Gagal mengambil data. Periksa koneksi dan tabel mahasiswa pada database latihan.", "Database")
         End Try
 
         Return dt
@@ -34,10 +34,7 @@ Module ModFunction
                 End Using
             End Using
         Catch ex As Exception
-            MessageBox.Show(
-            "Gagal mengeksekusi data:" & vbCrLf & ex.Message,
-            "Error Database"
-        )
+            MessageBox.Show("Gagal menyimpan data. Periksa isian dan koneksi database latihan.", "Database")
             Return False
         End Try
     End Function
