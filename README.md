@@ -272,15 +272,15 @@ Untuk mendemonstrasikan aplikasi dalam lingkungan kelompok, siapkan database uji
 
 ## Tugas dan latihan tambahan
 
-**Nomor tugas di folder bukan nomor pertemuan.** Contohnya, proyek **Tugas 2** adalah tugas **Pertemuan 07**, bukan Pertemuan 02. Tabel ini membedakan nama proyek, pertemuan yang sudah terkonfirmasi, dan hasil yang bisa diperiksa.
+**Nomor tugas di folder bukan nomor pertemuan.** Contohnya, proyek **Tugas 2** adalah tugas **Pertemuan 07**, bukan Pertemuan 02. Kolom pertemuan membedakan nomor pada bukti pengumpulan dari kaitan materi yang dipraktikkan.
 
 | Proyek atau bukti | Pertemuan | Yang bisa diperiksa |
 | --- | --- | --- |
+| **Tugas 1 — Login dan Pajak** | **Terkait materi 03–04:** struktur kendali, operator, dan ekspresi. | Uji login untuk membuka form pajak. Masukkan pendapatan pada dua rentang tarif berbeda untuk melihat bagaimana `If…ElseIf` memilih tarif dan perkalian menghasilkan jumlah pajak. |
 | **Tugas 5 — Laundry** | **05**, berdasarkan laporan tugas dan modul percabangan. | Masukkan 5 kg: bruto Rp30.000. Tanpa member, hasil Rp27.000; dengan member, Rp25.500. Bandingkan kedua hasil untuk menguji pengaruh kondisi member. |
 | **Tugas 2 — Peminjaman Buku** | **07**, sesuai arsip pengumpulan berlabel `Tugas07.zip`. | Uji lama pinjam `14` dan `15` dengan isian lain valid. Nilai pertama berada dalam rentang, yang kedua ditolak. Setelah ada entri, ekspor dan periksa `peminjaman.csv`. |
 | **Tugas 3 — Inventaris Buku** | **08**, sesuai arsip pengumpulan berlabel `Tugas08.zip`. | Cari `Atomic` dengan kategori **Nonfiksi**: satu baris cocok pada data awal. Ganti kategori ke **Fiksi**: tidak ada baris cocok. Uji juga penghapusan filter dan perubahan urutan. |
 | **Perbaikan Responsi — Kasir Fotokopi** | **09–10**, bukan praktikum reguler. | Gunakan transaksi contoh pada bagian Responsi untuk memeriksa penggabungan jumlah, ambang diskon, dan total. |
-| **Tugas 1 — Login dan Pajak** | **Belum terkonfirmasi.** | Solusinya ada dan menunjukkan validasi login, perpindahan form, dan perhitungan pajak. Nama proyek tidak membuktikan nomor pertemuan. |
 | **For Next dan Do While** | **Latihan perulangan.** | Periksa urutan hasil dan kondisi berhenti. Tidak dilabeli **Tugas 04** tanpa bukti penomoran. |
 
 Solusinya dapat dibuka dari [indeks tugas dan latihan](./docs/tugas.md). Nama folder lama tetap dipakai untuk membuka bukti asli. Daftar ini mencatat proyek dan arsip yang tersedia, bukan status pengumpulan di LMS.
