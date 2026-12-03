@@ -12,7 +12,7 @@ Indeks materi dan proyek **VB.NET Windows Forms**, dari pengenalan antarmuka sam
 | 04 | Struktur Perulangan | [Panduan](./docs/pertemuan-04.md) | [Urutan bilangan](./Pertemuan%204%20%20-%20Struktur%20Perulangan/Pertemuan%204%20%20-%20Struktur%20Perulangan.slnx) |
 | 05 | Modul, Fungsi, dan Array | [Panduan](./docs/pertemuan-05.md) | [Latihan array](./Pertemuan%205%20-%20Modul%20fungsi%20array/Pertemuan%205%20-%20Modul%20fungsi%20array.slnx) |
 | 06 | PostgreSQL dan Npgsql | [Penyiapan koneksi](./docs/pertemuan-06.md) | [Data mahasiswa](./Pertemuan%206%20-%20Database/Pertemuan%206%20-%20Database.slnx) |
-| 07 | Validasi Input dan Penanganan Kesalahan | [Panduan](./FormPendaftaran/README.md) | [Form pendaftaran](./FormPendaftaran/FormPendaftaran.slnx) |
+| 07 | Validasi Input dan Penanganan Kesalahan | [Panduan](./Pertemuan%2007%20-%20Validasi%20Input%20dan%20Penanganan%20Kesalahan/README.md) | [Form pendaftaran](./Pertemuan%2007%20-%20Validasi%20Input%20dan%20Penanganan%20Kesalahan/FormPendaftaran.slnx) |
 | 08 | DataGridView dan Koleksi Data | [Panduan](./Pertemuan%2008%20-%20DataGridView%20dan%20Koleksi%20Data/README.md) | [Data mahasiswa](./Pertemuan%2008%20-%20DataGridView%20dan%20Koleksi%20Data/DataMahasiswa.slnx) |
 | 09–10 | Responsi | [Perbaikan responsi](./docs/evaluasi-09-10.md) | Tidak ada praktikum reguler |
 | 11 | Windows API dan Timer Presentasi | [Panduan](./Pertemuan%2011%20-%20Windows%20API%20dan%20Timer%20Presentasi/README.md) | [Timer presentasi](./Pertemuan%2011%20-%20Windows%20API%20dan%20Timer%20Presentasi/DemoWindowsApi.sln) |
